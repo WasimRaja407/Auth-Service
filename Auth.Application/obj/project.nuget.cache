@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CfAYkM00tslfzHgrBfkL+iZcBNuvDp1O+JpuPGyT/obA6tFf1iTKercwksh4DKKE/N1aaHtIfrNRVStbXAvznA==",
+  "success": true,
+  "projectFilePath": "D:\\CqrsBassedApp\\Auth-Service\\Auth.Application\\Auth.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ZAHID\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
+    "C:\\Users\\ZAHID\\.nuget\\packages\\mediatr\\8.0.2\\mediatr.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
